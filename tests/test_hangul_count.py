@@ -11,6 +11,8 @@ class TestCountHangul(unittest.TestCase):
         self.assertEqual(count_hangul("가나다"), 3)
 
     # 이슈를 해결할 때: 버그를 재현하는 테스트를 이 아래에 추가하세요.
+    def test_last_hangul(self):
+        self.assertEqual(count_hangul("힣"), 1)
 
 
 if __name__ == "__main__":
